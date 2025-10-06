@@ -1,0 +1,44 @@
+# Configuration file for LLM Sentiment Analysis
+
+# Model Configuration
+model:
+  name: "bert-base-uncased"
+  max_length: 512
+  num_labels: 2
+  device: "auto"  # auto, cpu, cuda
+
+# Data Configuration
+data:
+  toxic_chat:
+    config: "toxicchat0124"
+    samples_per_class: 50
+  
+  url_classification:
+    samples_per_class: 20
+    top_n_classes: 5
+
+# Evaluation Configuration
+evaluation:
+  thresholds:
+    multilabel: 0.4
+    binary: 0.5
+  
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1_score
+    - confusion_matrix
+
+# Output Configuration
+output:
+  save_predictions: true
+  save_models: false
+  verbose: true
+  show_plots: true
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/classifier.log"
