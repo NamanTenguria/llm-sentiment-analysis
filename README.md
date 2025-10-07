@@ -192,9 +192,6 @@ Comprehensive evaluation utilities.
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 
@@ -203,13 +200,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [LMSYS](https://lmsys.org/) for the toxic-chat dataset
 - [SNATS](https://huggingface.co/snats) for the URL classification dataset
 
-## 📞 Support
 
-If you encounter any issues or have questions:
-
-1. Check the [Issues](https://github.com/yourusername/llm-sentiment-analysis/issues) page
-2. Create a new issue with detailed information
-3. Contact the maintainers
 
 ## 🔮 Future Enhancements
 
